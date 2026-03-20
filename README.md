@@ -37,8 +37,4 @@ what's underneath — at the level backend interviews actually probe.
 - Pure Java — no frameworks (intentional, 
   this is a fundamentals depth exercise)
 
-## Main Projects
-- Real-Time Event Ticketing Platform ← link after build
-- Digital Wallet & Payment Service ← link after build
-- Distributed Order Processing ← link after build
 
